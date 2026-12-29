@@ -1,0 +1,10 @@
+/node_modules/
+/vendor/
+/dist/
+/.wp-env/
+/.wp-env.override.json
+*.zip
+.DS_Store
+Thumbs.db
+phpcs.xml
+.phpunit.result.cache

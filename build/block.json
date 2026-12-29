@@ -1,0 +1,38 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "gudform/form",
+  "version": "1.0.0",
+  "title": "GudForm",
+  "category": "embed",
+  "icon": "feedback",
+  "description": "Embed a hosted GudForm form.",
+  "keywords": [
+    "form",
+    "survey",
+    "embed",
+    "gudform"
+  ],
+  "textdomain": "gudform",
+  "attributes": {
+    "slug": {
+      "type": "string",
+      "default": ""
+    },
+    "height": {
+      "type": "number",
+      "default": 600
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "anchor": false
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

@@ -1,0 +1,13 @@
+.wp-block-gudform-form,
+.gudform-embed {
+	width: 100%;
+	max-width: 100%;
+}
+
+.wp-block-gudform-form iframe,
+.gudform-embed iframe {
+	display: block;
+	width: 100%;
+	max-width: 100%;
+	border: 0;
+}
